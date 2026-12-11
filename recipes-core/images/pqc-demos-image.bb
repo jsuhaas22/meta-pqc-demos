@@ -18,5 +18,5 @@ IMAGE_INSTALL += " \
 	openvpn \
 	nginx \
 	mosquitto \
-	mosquitto-clients
+	mosquitto-clients \
 	"
